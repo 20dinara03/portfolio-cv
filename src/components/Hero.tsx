@@ -2,7 +2,7 @@
 
 import { motion, useReducedMotion } from "framer-motion";
 import { profile } from "@/data/profile";
-import { Download, MapPin, Mail } from "lucide-react";
+import { MapPin, Mail } from "lucide-react";
 import { GitHubIcon, LinkedInIcon } from "./Icons";
 
 export function Hero() {
@@ -29,10 +29,10 @@ export function Hero() {
 
           <p className="mt-3 text-xl font-medium text-foreground sm:text-2xl">
             {profile.professionalTitle}
-            <span className="text-muted"> | </span>
-            <span className="font-mono text-accent">
-              {profile.primaryStack.join(" · ")}
-            </span>
+          </p>
+
+          <p className="mt-2 font-mono text-sm text-accent sm:text-base">
+            {profile.primaryStack.join(" · ")}
           </p>
 
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground">
@@ -55,17 +55,6 @@ export function Hero() {
             >
               View Selected Work
             </a>
-            {profile.resumeUrl ? (
-              <a
-                href={profile.resumeUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-lg border border-border px-5 py-2.5 text-sm font-medium text-foreground transition hover:border-accent/30 hover:bg-surface-elevated"
-              >
-                <Download size={16} aria-hidden />
-                Download CV
-              </a>
-            ) : null}
             <a
               href={profile.github}
               target="_blank"

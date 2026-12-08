@@ -21,31 +21,29 @@ const jetbrains = JetBrains_Mono({
 });
 
 const siteDescription =
-  "Full-Stack Software Developer based in Bratislava, Slovakia. Portfolio featuring React, Next.js, TypeScript, Java, Spring Boot, Python, Node.js, and software engineering projects.";
+  "Software Engineer focused on AI Engineering, Machine Learning, Agentic Coding, Generative AI, MCP, and Full-Stack Development — based in Bratislava, Slovakia.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(profile.portfolio),
   title: {
-    default: `${profile.name} | Full-Stack Software Developer`,
+    default: `${profile.name} | Software Engineer — AI Engineering & Full-Stack`,
     template: `%s | ${profile.name}`,
   },
   description: siteDescription,
   keywords: [
-    "Full-Stack Software Developer",
     "Software Engineer",
-    "React",
-    "TypeScript",
-    "Next.js",
-    "Java",
-    "Spring Boot",
+    "AI Engineering",
+    "Machine Learning",
+    "Agentic Coding",
+    "Generative AI",
+    "Claude Code",
+    "Cursor",
+    "MCP",
     "Python",
-    "Node.js",
-    "Backend",
-    "Frontend",
-    "QA",
+    "TypeScript",
+    "Software Automation",
+    "Full-Stack Development",
     "Bratislava",
-    "Slovakia",
-    "VUT FIT",
     "Portfolio",
   ],
   authors: [{ name: profile.name }],
@@ -54,7 +52,7 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: `${profile.name} | Full-Stack Software Developer`,
+    title: `${profile.name} | Software Engineer — AI Engineering & Full-Stack`,
     description: siteDescription,
     type: "website",
     locale: "en_US",
@@ -63,7 +61,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${profile.name} | Full-Stack Software Developer`,
+    title: `${profile.name} | Software Engineer — AI Engineering & Full-Stack`,
     description: siteDescription,
   },
   robots: { index: true, follow: true },

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Menu, X, ExternalLink } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { profile } from "@/data/profile";
 import { GitHubIcon, LinkedInIcon } from "./Icons";
 import { cn } from "@/lib/utils";
@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils";
 const navLinks = [
   { href: "#about", label: "About", id: "about" },
   { href: "#projects", label: "Projects", id: "projects" },
+  { href: "#ai-workflow", label: "AI Workflow", id: "ai-workflow" },
   { href: "#experience", label: "Experience", id: "experience" },
   { href: "#skills", label: "Skills", id: "skills" },
   { href: "#education", label: "Education", id: "education" },
@@ -107,17 +108,6 @@ export function Header() {
           >
             <LinkedInIcon size={18} />
           </a>
-          {profile.resumeUrl ? (
-            <a
-              href={profile.resumeUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="ml-1 inline-flex items-center gap-1.5 rounded-lg border border-accent/30 bg-accent/10 px-3.5 py-2 text-sm font-medium text-accent transition hover:bg-accent/20"
-            >
-              CV
-              <ExternalLink size={13} aria-hidden />
-            </a>
-          ) : null}
         </div>
 
         <button
@@ -148,20 +138,6 @@ export function Header() {
                 </a>
               </li>
             ))}
-            {profile.resumeUrl && (
-              <li>
-                <a
-                  href={profile.resumeUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 rounded-md px-3 py-3 font-medium text-accent"
-                  onClick={() => setOpen(false)}
-                >
-                  CV
-                  <ExternalLink size={14} aria-hidden />
-                </a>
-              </li>
-            )}
           </ul>
           <div className="mt-4 flex gap-4 border-t border-border pt-4">
             <a

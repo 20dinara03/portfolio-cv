@@ -1,8 +1,24 @@
 import { ExternalLink, GraduationCap } from "lucide-react";
+import Link from "next/link";
 import { profile } from "@/data/profile";
 import { academicProjects } from "@/data/academic";
 import { SectionHeading } from "./SectionHeading";
 import { GitHubIcon } from "./Icons";
+
+const suiProjects = [
+  {
+    id: "ml-binary-classifiers",
+    name: "Generative & Discriminative Machine Learning Classifiers",
+  },
+  {
+    id: "neural-network-library",
+    name: "Neural Network Library — Deep Learning Fundamentals",
+  },
+  {
+    id: "freecell-search",
+    name: "AI Search Algorithms — FreeCell Solver",
+  },
+];
 
 export function Education() {
   const thesis = academicProjects.find((p) => p.id === "greenhouse");
@@ -17,7 +33,7 @@ export function Education() {
         <SectionHeading
           eyebrow="Education"
           title="Academic background"
-          description="MSc in Application Development and bachelor's degrees from FIT VUT Brno and KNRTU — supporting full-stack software engineering depth."
+          description="MSc in Application Development with Artificial Intelligence & Machine Learning coursework (SUI), plus bachelor's degrees from FIT VUT Brno and KNRTU."
         />
 
         <div className="mt-10 space-y-4">
@@ -57,14 +73,50 @@ export function Education() {
           ))}
         </div>
 
+        <div className="mt-12 rounded-xl border border-border bg-surface p-6 sm:p-7">
+          <h3 className="text-lg font-semibold text-foreground">
+            Artificial Intelligence & Machine Learning Coursework
+          </h3>
+          <p className="mt-2 max-w-3xl text-sm text-muted">
+            Subject SUI, FIT VUT — university coursework topics (not claimed as
+            multi-year commercial ML employment). Practical projects completed
+            within the course:
+          </p>
+          <ul className="mt-4 space-y-2">
+            {suiProjects.map((project) => (
+              <li key={project.id}>
+                <Link
+                  href={`/projects/${project.id}`}
+                  className="text-sm text-accent transition hover:text-accent/80"
+                >
+                  {project.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-6 flex flex-wrap gap-1.5">
+            {profile.aiCoursework.map((topic) => (
+              <span
+                key={topic}
+                className="rounded-md bg-surface-elevated px-2 py-0.5 text-[11px] text-muted"
+              >
+                {topic}
+              </span>
+            ))}
+          </div>
+        </div>
+
         {thesis && (
           <div className="mt-12">
             <h3 className="text-lg font-semibold text-foreground">
               Master&apos;s thesis
             </h3>
             <p className="mt-2 max-w-2xl text-sm text-muted">
-              Optional engineering project showing broader software development
-              experience beyond commercial frontend work.
+              Also featured as{" "}
+              <Link href="/projects/smart-greenhouse" className="text-accent">
+                Smart Greenhouse — IoT & MCP Integration
+              </Link>
+              .
             </p>
 
             <a
@@ -77,13 +129,14 @@ export function Education() {
                 {thesis.course}
               </p>
               <h4 className="mt-1 text-lg font-semibold text-foreground group-hover:text-accent">
-                {thesis.name}
+                Smart Greenhouse — IoT & MCP Integration
               </h4>
               <p className="mt-2 text-sm text-muted-foreground">
-                {thesis.description}
+                {thesis.description} Extended with a custom MCP server and Maestro
+                end-to-end mobile testing.
               </p>
               <div className="mt-3 flex flex-wrap gap-1.5">
-                {thesis.tags.map((tag) => (
+                {[...thesis.tags, "MCP", "Maestro"].map((tag) => (
                   <span
                     key={tag}
                     className="rounded bg-surface-elevated px-2 py-0.5 text-[11px] text-muted"

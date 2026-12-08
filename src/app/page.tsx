@@ -6,6 +6,7 @@ import { Skills } from "@/components/Skills";
 import { Education } from "@/components/Education";
 import { About } from "@/components/About";
 import { Contact } from "@/components/Contact";
+import { AIWorkflow } from "@/components/AIWorkflow";
 import { FadeIn } from "@/components/FadeIn";
 import { profile } from "@/data/profile";
 
@@ -39,17 +40,15 @@ const jsonLd = {
     },
   ],
   knowsAbout: [
-    "Full-Stack Development",
-    "React",
-    "TypeScript",
-    "Next.js",
-    "Java",
-    "Spring Boot",
+    "AI Engineering",
+    "Machine Learning",
+    "Agentic Coding",
+    "Generative AI",
+    "Model Context Protocol",
     "Python",
-    "Node.js",
-    "REST APIs",
+    "TypeScript",
+    "Full-Stack Development",
     "Software Engineering",
-    "QA",
   ],
   description: profile.tagline,
 };
@@ -67,6 +66,9 @@ export default function Home() {
       </FadeIn>
       <FadeIn>
         <FeaturedProjects />
+      </FadeIn>
+      <FadeIn>
+        <AIWorkflow />
       </FadeIn>
       <FadeIn>
         <Experience />

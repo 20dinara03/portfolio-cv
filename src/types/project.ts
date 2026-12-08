@@ -10,8 +10,12 @@ export type ProjectCategory =
   | "Full-Stack"
   | "Backend"
   | "AI"
+  | "Machine Learning"
+  | "Generative AI"
   | "Mobile & IoT"
-  | "E-commerce";
+  | "E-commerce"
+  | "Computer Vision"
+  | "Academic";
 
 export type CaseStudy = {
   productContext: string;
@@ -20,6 +24,21 @@ export type CaseStudy = {
   technicalImplementation: string[];
   challenges?: string[];
   result: string;
+  /** Optional structured subsections for AI-heavy projects */
+  sections?: {
+    title: string;
+    paragraphs?: string[];
+    bullets?: string[];
+  }[];
+  metrics?: {
+    label: string;
+    value: string;
+    note?: string;
+  }[];
+  comparisonRows?: {
+    label: string;
+    values: Record<string, string | number>;
+  }[];
 };
 
 export type Project = {
@@ -36,6 +55,9 @@ export type Project = {
   stack: string[];
   responsibilities?: string[];
   technicalHighlights?: string[];
+  /** Development used AI assistants — not the same as AI-powered product features */
+  aiAssistedDevelopment?: boolean;
+  collaborators?: string[];
   image?: string;
   imageAlt?: string;
   liveUrl?: string;

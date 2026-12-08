@@ -1,94 +1,43 @@
 import type { CaseStudy, Project } from "@/types/project";
+import { aiFeaturedProjects } from "./aiProjects";
 
 /**
- * Commercial project data verified against local Work repositories and Git history.
- * No commercial source code or private repository URLs are published.
- *
- * Status rule: public domains (not *.webstead.ru) → Live / Completed.
- * Staging/preview on webstead.ru → In Development.
- *
- * Featured order: Spinny → Cantexniki → AI Legal → Geospatial.
- * Project images are site photography/assets (not full-page screenshots).
+ * Commercial + portfolio projects. AI featured projects live in aiProjects.ts.
+ * No private repository URLs are published.
  */
 export const FEATURED_ORDER = [
-  "spinny",
-  "cantexniki",
   "ai-legal-platform",
-  "geospatial-platform",
+  "ml-binary-classifiers",
+  "neural-network-library",
+  "freecell-search",
+  "document-analysis",
+  "smart-greenhouse",
 ] as const;
 
 export const PROJECT_FILTERS = [
   "All",
-  "Frontend",
+  "AI",
+  "Machine Learning",
+  "Generative AI",
   "Full-Stack",
   "Backend",
-  "AI",
+  "Frontend",
   "Mobile & IoT",
   "E-commerce",
+  "Computer Vision",
+  "Academic",
 ] as const;
 
+
 export const projects: Project[] = [
-  {
-    id: "ai-legal-platform",
-    name: "AI-Powered Legal Services Platform",
-    year: "2026",
-    type: "personal",
-    status: "In Development",
-    featured: true,
-    commercial: false,
-    categories: ["Full-Stack", "AI"],
-    role: "Full-Stack / AI / SaaS",
-    description:
-      "A full-stack legal services platform designed to provide AI-powered assistance, legal service management, and appointment booking. Includes backend functionality, database integration, REST APIs, and AI service integration within a modular architecture.",
-    stack: [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Node.js",
-      "PostgreSQL",
-      "Redis",
-      "Docker",
-      "LLM",
-    ],
-    image: "/projects/ai-legal-platform.jpg",
-    imageAlt: "AI-powered legal services platform abstract cover",
-    responsibilities: [
-      "Developing a full-stack legal services platform with AI-powered assistance, service management, and appointment booking",
-      "Implementing backend functionality, database integration, REST APIs, and AI service integration within a modular architecture",
-    ],
-    technicalHighlights: [
-      "Modular full-stack architecture with REST APIs and database integration",
-      "AI/LLM-assisted service flows for legal assistance and booking",
-    ],
-    caseStudy: {
-      productContext:
-        "A legal services SaaS platform combining AI-powered assistance with service management and appointment booking.",
-      myRole:
-        "Full-stack developer implementing frontend and backend pieces of a modular architecture currently in active development.",
-      whatIBuilt: [
-        "Application structure for service management and appointment booking flows",
-        "Backend and REST API integration points for platform features",
-        "Database-backed data model foundations with PostgreSQL",
-        "AI service integration hooks within a modular architecture",
-      ],
-      technicalImplementation: [
-        "Next.js and React with TypeScript",
-        "Node.js backend services and REST APIs",
-        "PostgreSQL and Redis for data and caching",
-        "Dockerized development workflow",
-        "LLM integration for AI-powered assistance",
-      ],
-      result:
-        "In development — core architecture and feature work in progress; no public production deployment yet.",
-    },
-  },
+  ...aiFeaturedProjects,
   {
     id: "geospatial-platform",
     name: "Geospatial Data Management & Processing Platform",
     year: "2023–2024",
     type: "personal",
     status: "Completed",
-    featured: true,
+    featured: false,
     commercial: false,
     categories: ["Backend", "Full-Stack"],
     role: "Backend / Data Processing / Geospatial Systems · Meridian LLC",
@@ -146,6 +95,7 @@ export const projects: Project[] = [
     status: "In Development",
     featured: false,
     commercial: true,
+    aiAssistedDevelopment: true,
     categories: ["Frontend", "E-commerce"],
     role: "Frontend Developer · Premium Furniture Catalog",
     description:
@@ -191,6 +141,7 @@ export const projects: Project[] = [
     status: "Live",
     featured: true,
     commercial: true,
+    aiAssistedDevelopment: true,
     categories: ["Frontend", "E-commerce"],
     role: "Frontend Developer · E-commerce Platform",
     description:
@@ -250,6 +201,7 @@ export const projects: Project[] = [
     status: "Live",
     featured: false,
     commercial: true,
+    aiAssistedDevelopment: true,
     categories: ["Frontend", "E-commerce"],
     role: "Frontend Developer · E-commerce",
     description: "Door manufacturer storefront (Poseidon Doors) — WooCommerce catalog, product configurator, 3D door viewer, cart, and checkout. Primary frontend contributor.",
@@ -298,6 +250,7 @@ export const projects: Project[] = [
     status: "In Development",
     featured: false,
     commercial: true,
+    aiAssistedDevelopment: true,
     categories: ["Frontend"],
     role: "Frontend Developer · Architecture & Construction",
     description:
@@ -332,6 +285,7 @@ export const projects: Project[] = [
     status: "In Development",
     featured: false,
     commercial: true,
+    aiAssistedDevelopment: true,
     categories: ["Frontend"],
     role: "Frontend Developer · Site migration",
     description: "Construction company site migrated from Tilda to React + Vite + TypeScript — project catalog, blog, legal pages, and responsive layouts. Active development.",
@@ -359,6 +313,7 @@ export const projects: Project[] = [
     status: "Live",
     featured: false,
     commercial: true,
+    aiAssistedDevelopment: true,
     categories: ["Frontend"],
     role: "Frontend Developer · Corporate WordPress",
     description: "Construction company WordPress site — custom theme for completed and project houses, portfolios, and request forms integrated with Webstead forms API.",
@@ -381,6 +336,7 @@ export const projects: Project[] = [
     status: "Live",
     featured: false,
     commercial: true,
+    aiAssistedDevelopment: true,
     categories: ["Frontend"],
     role: "Frontend Developer · Corporate portal",
     description: "Career portal for an engineering & construction company — bilingual RU/EN, vacancies, and candidate flows.",
@@ -406,6 +362,7 @@ export const projects: Project[] = [
     status: "Live",
     featured: false,
     commercial: true,
+    aiAssistedDevelopment: true,
     categories: ["Frontend"],
     role: "Frontend Developer · Commercial Website",
     description:
@@ -435,6 +392,7 @@ export const projects: Project[] = [
     status: "Live",
     featured: true,
     commercial: true,
+    aiAssistedDevelopment: true,
     categories: ["Frontend", "Full-Stack"],
     role: "Frontend Developer · SaaS Web Application",
     description:
@@ -501,6 +459,7 @@ export const projects: Project[] = [
     status: "In Development",
     featured: false,
     commercial: true,
+    aiAssistedDevelopment: true,
     categories: ["Frontend", "E-commerce"],
     role: "Frontend Developer · E-commerce SPA",
     description: "Door-manufacturer catalog SPA with product configurator, filters, pagination, cart context, and checkout flows. React + Vite + TypeScript; staging build in active development.",
@@ -550,6 +509,7 @@ export const projects: Project[] = [
     status: "In Development",
     featured: false,
     commercial: true,
+    aiAssistedDevelopment: true,
     categories: ["Frontend"],
     role: "Frontend Developer · Corporate site",
     description: "Architecture bureau site rebuilt in Next.js from a Tilda design — CMS-driven projects, forms with phone validation, video, careers, and contacts. Primary frontend author.",
@@ -578,6 +538,7 @@ export const projects: Project[] = [
     status: "In Development",
     featured: false,
     commercial: true,
+    aiAssistedDevelopment: true,
     categories: ["Frontend", "E-commerce"],
     role: "Frontend Developer · CMS / storefront",
     description: "Specialized doors storefront on Joomla — migration/maintenance, Projects section with category filters, photo bank grid, and contacts updates. Active development.",
@@ -606,6 +567,7 @@ export const projects: Project[] = [
     status: "In Development",
     featured: false,
     commercial: true,
+    aiAssistedDevelopment: true,
     categories: ["Frontend"],
     role: "Frontend Developer · Landing",
     description: "Marketing landing with HTML/CSS/JS — request cards, FAQ motion, form controls, and Docker/nginx staging deploy.",
@@ -629,6 +591,7 @@ export const projects: Project[] = [
     status: "Live",
     featured: false,
     commercial: true,
+    aiAssistedDevelopment: true,
     categories: ["Frontend"],
     role: "Frontend Developer · Main site + generator",
     description: "Main Kuptsov Realty site plus a Handlebars template generator shipping dozens of business-center promo landings.",
@@ -654,6 +617,7 @@ export const projects: Project[] = [
     status: "Live",
     featured: false,
     commercial: true,
+    aiAssistedDevelopment: true,
     categories: ["Frontend"],
     role: "Frontend Developer · Logistics platform",
     description: "International logistics site with geo IP routing, delivery calculator, and personal account entry.",
@@ -679,6 +643,7 @@ export const projects: Project[] = [
     status: "Live",
     featured: false,
     commercial: true,
+    aiAssistedDevelopment: true,
     categories: ["Frontend", "E-commerce"],
     role: "Frontend Developer · E-commerce",
     description: "Official Daikin dealer storefront — catalog, promos, installation services, and cart.",
@@ -695,6 +660,7 @@ export const projects: Project[] = [
     status: "In Development",
     featured: false,
     commercial: true,
+    aiAssistedDevelopment: true,
     categories: ["Frontend"],
     role: "Frontend Developer · Luxury brand",
     description: "Architecture bureau site for luxury real estate — mission, process, portfolio, and contact flows. Staging preview.",
@@ -711,6 +677,7 @@ export const projects: Project[] = [
     status: "Live",
     featured: false,
     commercial: true,
+    aiAssistedDevelopment: true,
     categories: ["Frontend", "E-commerce"],
     role: "Frontend Developer · E-commerce",
     description: "Moisture-resistant doors storefront — catalog, online configurator, gallery, and cart.",

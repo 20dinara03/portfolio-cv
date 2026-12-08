@@ -13,18 +13,22 @@ export type ExperienceItem = {
 /** Professional experience — reverse chronological */
 export const experienceList: ExperienceItem[] = [
   {
-    role: "Frontend Developer",
+    role: "Frontend Developer — AI-assisted Software Engineering",
     company: "WebStead",
     companyUrl: "https://webstead.ru/",
     period: "August 2024 – October 2026",
     dateTime: "2024-08/2026-10",
     location: "Moscow, Russia",
     summary:
-      "Developed and maintained commercial SaaS, e-commerce, and corporate web applications using React, Next.js, TypeScript, and JavaScript.",
+      "Developed and maintained commercial SaaS, e-commerce, and corporate web applications using React, Next.js, TypeScript, and JavaScript — with AI-assisted engineering workflows.",
     bullets: [
+      "Developed and maintained commercial SaaS, e-commerce, and corporate applications using AI-assisted software engineering workflows with Claude and Cursor",
+      "Applied agentic coding, structured implementation planning, project-specific AI rules, and MCP integrations, including Figma MCP",
+      "Used AI coding assistants for repository navigation, feature implementation, debugging, refactoring, and code optimization",
+      "Applied AI-assisted automated testing and end-to-end testing workflows; critically reviewed AI-generated code for correctness and maintainability",
       "Implemented interactive dashboards, authentication-related interfaces, CRUD functionality, complex forms, and REST API integrations",
       "Built reusable UI components and responsive interfaces, using Redux Toolkit for application state management where needed",
-      "Worked with existing codebases, investigated bugs, improved UI functionality, and delivered features through Git-based workflows",
+      "Worked with existing codebases and delivered features through Git-based development workflows",
     ],
     stack: [
       "React",
@@ -33,6 +37,10 @@ export const experienceList: ExperienceItem[] = [
       "JavaScript",
       "Redux Toolkit",
       "REST APIs",
+      "Cursor",
+      "Claude",
+      "MCP",
+      "Playwright",
       "Git",
     ],
   },
@@ -65,5 +73,5 @@ export const experienceList: ExperienceItem[] = [
   },
 ];
 
-/** @deprecated use experienceList — kept for compatibility during migration */
+/** @deprecated use experienceList */
 export const experience = experienceList[0];

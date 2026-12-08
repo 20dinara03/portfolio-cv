@@ -1,6 +1,6 @@
 import { profile } from "@/data/profile";
 import { SectionHeading } from "./SectionHeading";
-import { Mail, MapPin, Download, Phone } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { GitHubIcon, LinkedInIcon } from "./Icons";
 
 export function Contact() {
@@ -13,7 +13,7 @@ export function Contact() {
         <SectionHeading
           eyebrow="Contact"
           title="Interested in working together?"
-          description="Open to Full-Stack, Frontend, Backend, Software Engineering, QA & Software Testing, and IT Analysis roles in Bratislava and across Slovakia."
+          description="Open to AI Engineering, Machine Learning, Full-Stack, Backend, Frontend, Software Engineering, QA, and IT Analysis roles in Bratislava and across Slovakia."
           align="center"
         />
 
@@ -71,17 +71,6 @@ export function Contact() {
               <LinkedInIcon size={15} />
               LinkedIn
             </a>
-            {profile.resumeUrl && (
-              <a
-                href={profile.resumeUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 transition hover:text-accent"
-              >
-                <Download size={15} aria-hidden />
-                Download CV
-              </a>
-            )}
             <p className="flex items-center justify-center gap-2">
               <MapPin size={15} className="text-accent" aria-hidden />
               {profile.relocationStatus}
