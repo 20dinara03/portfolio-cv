@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight, ExternalLink } from "lucide-react";
 import type { Project } from "@/types/project";
 import { StatusBadge } from "@/components/ui/StatusBadge";
+import { GitHubIcon } from "@/components/Icons";
 
 type CommercialProjectCardProps = {
   project: Project;
@@ -76,6 +77,18 @@ export function CommercialProjectCard({ project }: CommercialProjectCardProps) {
               className="inline-flex items-center gap-1.5 text-sm text-muted transition hover:text-foreground"
             >
               Live site
+              <ExternalLink size={13} aria-hidden />
+            </a>
+          )}
+          {project.githubUrl && (
+            <a
+              href={project.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-sm text-muted transition hover:text-foreground"
+            >
+              <GitHubIcon size={13} />
+              View Source Code
               <ExternalLink size={13} aria-hidden />
             </a>
           )}

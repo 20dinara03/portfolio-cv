@@ -2,7 +2,8 @@ import type { Project } from "@/types/project";
 
 /**
  * AI / ML / Agentic engineering projects.
- * Private repository URLs are intentionally NOT exposed as public githubUrl.
+ * Public SUI AI/ML repos are linked via githubUrl.
+ * Collaborative third-party repos (document analysis, shooting) stay unlinked.
  */
 export const aiFeaturedProjects: Project[] = [
   {
@@ -151,6 +152,7 @@ export const aiFeaturedProjects: Project[] = [
       "Academic machine learning project exploring generative and discriminative approaches to binary classification — Gaussian probabilistic models and logistic regression implemented from scratch. Collaborative coursework with Evgeny Torbin.",
     stack: ["Python", "NumPy", "SciPy", "Jupyter", "Matplotlib"],
     collaborators: ["Evgeny Torbin"],
+    githubUrl: "https://github.com/20dinara03/binary-classifiers-SUI-VUT-FIT",
     image: "/projects/ml-classifiers.jpg",
     imageAlt: "Binary classifier accuracy comparison chart cover",
     technicalHighlights: [
@@ -267,6 +269,8 @@ export const aiFeaturedProjects: Project[] = [
       "Makefile",
     ],
     collaborators: ["Evgeny Torbin"],
+    githubUrl:
+      "https://github.com/20dinara03/freecell-search-algorithms-SUI-VUT-FIT",
     image: "/projects/freecell-search.jpg",
     imageAlt: "Search algorithm benchmark comparison cover",
     technicalHighlights: [

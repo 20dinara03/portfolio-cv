@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight, ExternalLink } from "lucide-react";
 import type { Project } from "@/types/project";
 import { StatusBadge } from "@/components/ui/StatusBadge";
+import { GitHubIcon } from "@/components/Icons";
 
 type FeaturedProjectCardProps = {
   project: Project;
@@ -127,6 +128,18 @@ export function FeaturedProjectCard({
               className="inline-flex items-center gap-1.5 rounded-lg border border-border px-3.5 py-2 text-sm font-medium text-foreground transition hover:border-accent/30 hover:bg-surface-elevated"
             >
               {project.secondaryUrlLabel ?? "More"}
+              <ExternalLink size={14} aria-hidden />
+            </a>
+          )}
+          {project.githubUrl && (
+            <a
+              href={project.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-border px-3.5 py-2 text-sm font-medium text-foreground transition hover:border-accent/30 hover:bg-surface-elevated"
+            >
+              <GitHubIcon size={14} />
+              View Source Code
               <ExternalLink size={14} aria-hidden />
             </a>
           )}

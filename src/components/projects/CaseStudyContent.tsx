@@ -200,7 +200,7 @@ export function CaseStudyContent({ project }: CaseStudyContentProps) {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-lg border border-border px-4 py-2.5 text-sm font-medium text-foreground transition hover:border-accent/30"
                 >
-                  GitHub
+                  View Source Code
                   <ExternalLink size={14} aria-hidden />
                 </a>
               )}
