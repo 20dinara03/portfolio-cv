@@ -13,22 +13,22 @@ export type ExperienceItem = {
 /** Professional experience — reverse chronological */
 export const experienceList: ExperienceItem[] = [
   {
-    role: "Frontend Developer — AI-assisted Software Engineering",
+    role: "Frontend Developer",
     company: "WebStead",
     companyUrl: "https://webstead.ru/",
     period: "August 2024 – October 2026",
     dateTime: "2024-08/2026-10",
     location: "Moscow, Russia",
     summary:
-      "Developed and maintained commercial SaaS, e-commerce, and corporate web applications using React, Next.js, TypeScript, and JavaScript — with AI-assisted engineering workflows.",
+      "Developed commercial SaaS, e-commerce, and corporate applications using React, Next.js, TypeScript, and JavaScript — with Claude, Cursor, and MCP tools as part of the engineering process.",
     bullets: [
-      "Developed and maintained commercial SaaS, e-commerce, and corporate applications using AI-assisted software engineering workflows with Claude and Cursor",
-      "Applied agentic coding, structured implementation planning, project-specific AI rules, and MCP integrations, including Figma MCP",
-      "Used AI coding assistants for repository navigation, feature implementation, debugging, refactoring, and code optimization",
-      "Applied AI-assisted automated testing and end-to-end testing workflows; critically reviewed AI-generated code for correctness and maintainability",
-      "Implemented interactive dashboards, authentication-related interfaces, CRUD functionality, complex forms, and REST API integrations",
-      "Built reusable UI components and responsive interfaces, using Redux Toolkit for application state management where needed",
-      "Worked with existing codebases and delivered features through Git-based development workflows",
+      "Developed commercial SaaS, e-commerce, and corporate applications using React, Next.js, TypeScript, and JavaScript",
+      "Used Claude and Cursor for implementation planning, feature development, debugging, and refactoring",
+      "Integrated MCP tools, including Figma MCP, and applied project-specific development rules",
+      "Implemented REST API integrations, automated testing workflows, and code reviews to ensure software quality and maintainability",
+      "Built interactive dashboards, authentication-related interfaces, CRUD functionality, complex forms, and reusable UI components",
+      "Used Redux Toolkit for application state management where needed and delivered features through Git-based workflows",
+      "Worked with existing codebases across SaaS, e-commerce, and corporate projects",
     ],
     stack: [
       "React",

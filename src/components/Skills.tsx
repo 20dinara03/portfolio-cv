@@ -8,7 +8,7 @@ export function Skills() {
         <SectionHeading
           eyebrow="Technical Skills"
           title="Technology foundation"
-          description="AI & Machine Learning first, then generative/agentic tooling, testing, languages, backend, infrastructure, and frontend application development."
+          description="Machine Learning first, then generative/agentic tooling, testing, languages, backend, infrastructure, and frontend application development."
         />
 
         <div className="mt-10 grid gap-5 sm:grid-cols-2">

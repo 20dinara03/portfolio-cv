@@ -1,0 +1,19 @@
+{
+  "redirects": [
+    {
+      "source": "/resume",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/resume/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/:file(.*)\\.pdf",
+      "destination": "/",
+      "permanent": false
+    }
+  ]
+}

@@ -9,9 +9,9 @@ export function AIWorkflow() {
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <SectionHeading
-          eyebrow="AI Engineering Workflow"
-          title="How I build with AI — without accepting it blindly"
-          description="A practical engineering loop: specify, plan, implement with agents and MCP, test, review, evaluate, and deliver. AI output is validated against requirements."
+          eyebrow="Engineering Workflow"
+          title="How I build with coding assistants — without accepting them blindly"
+          description="A practical engineering loop: specify, plan, implement with agents and MCP integrations, test, review, evaluate, and deliver. Generated output is validated against requirements."
         />
 
         <ol className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

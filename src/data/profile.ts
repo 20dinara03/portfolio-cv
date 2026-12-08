@@ -1,20 +1,19 @@
 export const profile = {
   name: "Dinara Garipova",
-  professionalTitle: "Software Engineer | AI Engineering & Full-Stack Development",
+  professionalTitle: "Software Engineer | Machine Learning & Full-Stack",
   primaryStack: [
     "Machine Learning",
     "Agentic Coding",
-    "AI Automation",
     "Python",
     "TypeScript",
     "Full-Stack Development",
   ] as const,
   tagline:
-    "Software Engineer with over two years of commercial software development experience and a Master's degree in Application Development from Brno University of Technology. My interests and experience span Artificial Intelligence, Machine Learning, Agentic Software Engineering, AI-powered applications, and Full-Stack Development. I use AI coding assistants, MCP integrations, structured development workflows, and automated testing to turn complex ideas into reliable software solutions.",
+    "Software Engineer with over two years of commercial development experience and a Master's degree in Application Development from Brno University of Technology. I work across Machine Learning, generative model integrations, agentic coding workflows, and Full-Stack Development — using Claude, Cursor, MCP integrations, and automated testing to ship reliable software.",
 
-  relocationStatus: "Bratislava, Slovakia",
-  location: "Bratislava, Slovakia",
-  targetLocation: "Bratislava, Slovakia",
+  relocationStatus: "Brno, Czech Republic (relocating)",
+  location: "Brno, Czech Republic (relocating)",
+  targetLocation: "Brno, Czech Republic",
 
   email: "garipovad020@gmail.com",
   phone: "+420 705 924 816",
@@ -30,16 +29,15 @@ export const profile = {
   },
 
   about: [
-    "I am a Software Engineer with commercial full-stack experience and an academic foundation in Artificial Intelligence and Machine Learning from Brno University of Technology. I enjoy building products that combine thoughtful interfaces with solid application logic — and increasingly, systems that integrate generative AI and classical ML approaches.",
-    "Alongside commercial React, Next.js, and TypeScript work, I study and implement machine learning and classical AI methods: generative and discriminative classifiers, neural network fundamentals, heuristic search, OCR and document intelligence, and AI-powered applications. I also work with generative AI tooling — Claude Code, Cursor, MCP integrations and custom MCP servers, structured planning, and AI-assisted architecture — while critically reviewing and testing AI-generated code rather than accepting it blindly.",
-    "I am especially interested in agentic software engineering, AI automation, benchmarking and evaluation, and Responsible AI practices such as secure credential handling and controlled LLM execution. Outside of coding, I love figure skating, dancing, playing drums, fitness, and experimenting with new recipes — and exploring how software interacts with the physical world through IoT projects like my Smart Greenhouse thesis.",
+    "I am a Software Engineer with commercial full-stack experience and an academic foundation in Machine Learning from Brno University of Technology. I enjoy building products that combine thoughtful interfaces with solid application logic — and increasingly, systems that integrate generative models and classical ML approaches.",
+    "Alongside commercial React, Next.js, and TypeScript work, I study and implement machine learning methods: generative and discriminative classifiers, neural network fundamentals, heuristic search, OCR and document intelligence, and LLM-backed applications. Day to day I use Claude Code, Cursor, MCP integrations (including Figma MCP), Claude Skills, and project-specific rules for planning and implementation — while reviewing and testing generated code rather than accepting it blindly.",
+    "I am especially interested in agentic coding, workflow automation, benchmarking and evaluation, and Responsible AI practices such as secure credential handling and controlled LLM execution. Outside of coding, I love figure skating, dancing, playing drums, fitness, and experimenting with new recipes — and exploring how software interacts with the physical world through IoT projects like my Smart Greenhouse thesis.",
   ],
 
   openTo: [
-    "AI Engineering",
     "Machine Learning",
-    "Full-Stack Development",
     "Software Engineering",
+    "Full-Stack Development",
     "Backend Development",
     "Frontend Development",
     "QA & Software Testing",
@@ -111,6 +109,6 @@ export const profile = {
     "Game-playing Algorithms",
     "Local Search",
     "Constraint Satisfaction Problems",
-    "AI Applications",
+    "Intelligent Applications",
   ],
 };

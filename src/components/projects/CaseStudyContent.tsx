@@ -45,7 +45,7 @@ export function CaseStudyContent({ project }: CaseStudyContentProps) {
           <StatusBadge status={project.status} />
           {project.aiAssistedDevelopment && (
             <span className="rounded-md border border-accent/30 bg-accent/10 px-2 py-0.5 text-[11px] font-medium uppercase tracking-wide text-accent">
-              AI-assisted development
+              Built with assistants
             </span>
           )}
           <span className="text-sm text-muted">{project.role}</span>

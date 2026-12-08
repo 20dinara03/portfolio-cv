@@ -13,7 +13,7 @@ export function Contact() {
         <SectionHeading
           eyebrow="Contact"
           title="Interested in working together?"
-          description="Open to AI Engineering, Machine Learning, Full-Stack, Backend, Frontend, Software Engineering, QA, and IT Analysis roles in Bratislava and across Slovakia."
+          description="Open to Machine Learning, Full-Stack, Backend, Frontend, Software Engineering, QA, and IT Analysis roles — Brno, Czech Republic (relocating)."
           align="center"
         />
 

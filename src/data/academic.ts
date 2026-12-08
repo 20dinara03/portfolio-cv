@@ -17,7 +17,7 @@ export const academicProjects: AcademicProject[] = [
     github: "https://github.com/20dinara03/smart-greenhouse-mobile-THE-VUT-FIT",
     tags: ["Node.js", "Express", "Flutter", "Firebase", "IoT"],
     description:
-      "End-to-end IoT system connecting ESP32 firmware, a Node.js REST backend, and a Flutter mobile app — broader software integration beyond frontend UI work.",
+      "End-to-end IoT system connecting ESP32 firmware, a Node.js REST backend, and a Flutter mobile app — with Maestro end-to-end mobile testing.",
     highlight: true,
   },
   {

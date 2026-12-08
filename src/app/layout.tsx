@@ -21,29 +21,28 @@ const jetbrains = JetBrains_Mono({
 });
 
 const siteDescription =
-  "Software Engineer focused on AI Engineering, Machine Learning, Agentic Coding, Generative AI, MCP, and Full-Stack Development — based in Bratislava, Slovakia.";
+  "Software Engineer focused on Machine Learning, generative model integrations, agentic coding, and Full-Stack Development — Brno, Czech Republic (relocating).";
 
 export const metadata: Metadata = {
   metadataBase: new URL(profile.portfolio),
   title: {
-    default: `${profile.name} | Software Engineer — AI Engineering & Full-Stack`,
+    default: `${profile.name} | Software Engineer — ML & Full-Stack`,
     template: `%s | ${profile.name}`,
   },
   description: siteDescription,
   keywords: [
     "Software Engineer",
-    "AI Engineering",
     "Machine Learning",
+    "LLM Integration",
     "Agentic Coding",
-    "Generative AI",
+    "Full-Stack Development",
     "Claude Code",
     "Cursor",
     "MCP",
     "Python",
     "TypeScript",
-    "Software Automation",
-    "Full-Stack Development",
-    "Bratislava",
+    "Brno",
+    "Czech Republic",
     "Portfolio",
   ],
   authors: [{ name: profile.name }],
@@ -52,7 +51,7 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: `${profile.name} | Software Engineer — AI Engineering & Full-Stack`,
+    title: `${profile.name} | Software Engineer — ML & Full-Stack`,
     description: siteDescription,
     type: "website",
     locale: "en_US",
@@ -61,7 +60,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${profile.name} | Software Engineer — AI Engineering & Full-Stack`,
+    title: `${profile.name} | Software Engineer — ML & Full-Stack`,
     description: siteDescription,
   },
   robots: { index: true, follow: true },

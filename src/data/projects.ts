@@ -9,7 +9,6 @@ export const FEATURED_ORDER = [
   "ai-legal-platform",
   "ml-binary-classifiers",
   "neural-network-library",
-  "freecell-search",
   "document-analysis",
   "smart-greenhouse",
 ] as const;

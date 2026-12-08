@@ -1,8 +1,8 @@
 import type { Project } from "@/types/project";
 
 /**
- * AI / ML / Agentic engineering projects.
- * Public SUI AI/ML repos are linked via githubUrl.
+ * Featured ML / LLM / engineering projects.
+ * Public SUI repos are linked via githubUrl.
  * Collaborative third-party repos (document analysis, shooting) stay unlinked.
  */
 export const aiFeaturedProjects: Project[] = [
@@ -15,9 +15,9 @@ export const aiFeaturedProjects: Project[] = [
     featured: true,
     commercial: false,
     categories: ["AI", "Generative AI", "Full-Stack"],
-    role: "Generative AI · LLM Integration · Agentic Engineering · Responsible AI",
+    role: "LLM Integration · Agentic Engineering · Responsible AI",
     description:
-      "Independent full-stack legal services platform for a real legal business — AI-powered assistance, service management, inquiry handling, and appointment booking, built with controlled LLM execution and Responsible AI practices.",
+      "Independent full-stack legal services platform for a real legal business — LLM assistance, service management, inquiry handling, and appointment booking, with controlled execution and Responsible AI practices.",
     stack: [
       "Claude Code",
       "Cursor",
@@ -34,54 +34,54 @@ export const aiFeaturedProjects: Project[] = [
       "Playwright",
     ],
     image: "/projects/ai-legal-platform.jpg",
-    imageAlt: "AI-powered legal services platform abstract cover",
+    imageAlt: "Legal services platform with LLM assistance abstract cover",
     aiAssistedDevelopment: true,
     technicalHighlights: [
       "Modular LLM gateway with mock/live modes and Zod-validated structured JSON",
-      "18 synthetic AI benchmark scenarios + controlled live LLM experiments",
+      "18 synthetic benchmark scenarios + controlled live LLM experiments",
       "Responsible AI controls: credentials, budgets, concurrency, and uncertainty handling",
     ],
     responsibilities: [
-      "Building AI-powered legal assistance alongside service management and appointment booking",
-      "Implementing modular AI integration with structured response validation",
-      "Applying agentic software engineering with Claude Code and Cursor under review/test gates",
+      "Building LLM-backed legal assistance alongside service management and appointment booking",
+      "Implementing modular LLM integration with structured response validation",
+      "Applying agentic coding with Claude Code and Cursor under review/test gates",
       "Designing Responsible AI controls for credentials, token/cost limits, and policy checks",
     ],
     caseStudy: {
       productContext:
-        "A legal services platform designed for a real legal business. It combines AI-powered assistance with structured information processing, service management, inquiry handling, and consultation booking — while keeping verified information separated from AI-generated hypotheses.",
+        "A legal services platform designed for a real legal business. It combines LLM assistance with structured information processing, service management, inquiry handling, and consultation booking — while keeping verified information separated from model-generated hypotheses.",
       myRole:
-        "Independent full-stack / AI engineering owner: architecture, LLM integration, agentic development workflow, evaluation harness, and Responsible AI controls. Status: Independent Project — In Development.",
+        "Independent full-stack owner: architecture, LLM integration, agentic development workflow, evaluation harness, and Responsible AI controls. Status: Independent Project — In Development.",
       whatIBuilt: [
         "Platform foundations for services, inquiries, and appointment booking",
-        "Modular AI integration layer with controlled mock and live execution modes",
+        "Modular LLM integration layer with controlled mock and live execution modes",
         "Structured JSON responses validated with Zod schemas and assistant policies",
-        "Synthetic AI benchmark scenarios and automated regression-oriented AI tests",
+        "Synthetic benchmark scenarios and automated regression-oriented tests",
         "Secure credential handling, request/token/cost limits, and Redis-based budget tracking",
       ],
       technicalImplementation: [
         "Next.js / React / TypeScript frontend with Node.js backend services",
-        "PostgreSQL for application data; Redis for caching and AI budget tracking",
+        "PostgreSQL for application data; Redis for caching and budget tracking",
         "YandexGPT 5.1 via an LLM gateway abstraction with mock-first development",
-        "Zod schema validation and policy checks for AI outputs",
+        "Zod schema validation and policy checks for model outputs",
         "Playwright for automated testing; Claude Code and Cursor for agentic implementation",
         "Dockerized development workflow",
       ],
       challenges: [
         "First controlled live LLM experiment failed schema validation — investigated, fixed, and re-validated successfully on a second controlled live request",
-        "Keeping uncertainty visible: AI hypotheses must not be presented as verified legal facts",
+        "Keeping uncertainty visible: model hypotheses must not be presented as verified legal facts",
         "Preventing uncontrolled live API spend with request, token, cost, and concurrency limits",
       ],
       result:
-        "In development. Confirmed evaluation artefacts include 18 synthetic benchmark scenarios and 2 controlled live LLM experiments. Legal correctness of all AI answers is not claimed as proven; AI output requires human consultation where appropriate.",
+        "In development. Confirmed evaluation artefacts include 18 synthetic benchmark scenarios and 2 controlled live LLM experiments. Legal correctness of all model answers is not claimed as proven; output requires human consultation where appropriate.",
       sections: [
         {
-          title: "AI Architecture",
+          title: "LLM Architecture",
           bullets: [
-            "Modular AI integration behind an LLM gateway / provider abstraction",
+            "Modular integration behind an LLM gateway / provider abstraction",
             "Mock and live execution modes for safe development",
             "Structured JSON responses with Zod schema validation",
-            "Assistant policies, uncertainty handling, and separation of verified information from AI-generated hypotheses",
+            "Assistant policies, uncertainty handling, and separation of verified information from model-generated hypotheses",
             "Controlled execution rather than unconstrained free-form generation",
           ],
         },
@@ -90,15 +90,15 @@ export const aiFeaturedProjects: Project[] = [
           bullets: [
             "Claude Code and Cursor for planning and implementation",
             "Specification-driven development with phases, acceptance criteria, and checkpoints",
-            "AI-assisted debugging, refactoring, and documentation",
-            "Code review and regression testing before accepting AI-generated changes",
+            "Debugging, refactoring, and documentation with tooling under engineer review",
+            "Code review and regression testing before accepting generated changes",
           ],
         },
         {
-          title: "AI Evaluation & Testing",
+          title: "Evaluation & Testing",
           bullets: [
-            "18 synthetic AI benchmark scenarios",
-            "Automated AI tests, mock testing, regression testing",
+            "18 synthetic benchmark scenarios",
+            "Automated tests, mock testing, regression testing",
             "Schema validation and policy validation",
             "Controlled live experiments with latency, token usage, cost estimation, and failure analysis",
             "Engineering case study: live schema failure → investigation → fix → successful re-validation",
@@ -107,16 +107,16 @@ export const aiFeaturedProjects: Project[] = [
         {
           title: "Responsible AI & Security",
           bullets: [
-            "Secure API credential handling and explicit authorization for live AI execution",
+            "Secure API credential handling and explicit authorization for live LLM execution",
             "Mock-first development and controlled live access",
             "Request, token, cost, and concurrency limits with Redis-based budget tracking",
-            "AI safety policies, structured output validation, uncertainty handling, and human consultation requirements",
+            "Safety policies, structured output validation, uncertainty handling, and human consultation requirements",
           ],
         },
       ],
       metrics: [
         {
-          label: "Synthetic AI benchmarks",
+          label: "Synthetic benchmarks",
           value: "18 scenarios",
           note: "Offline / synthetic — not all executed as live paid LLM calls",
         },
@@ -146,7 +146,7 @@ export const aiFeaturedProjects: Project[] = [
     status: "Completed",
     featured: true,
     commercial: false,
-    categories: ["Machine Learning", "AI", "Academic"],
+    categories: ["Machine Learning", "Academic"],
     role: "Machine Learning · Academic Project · FIT VUT SUI",
     description:
       "Academic machine learning project exploring generative and discriminative approaches to binary classification — Gaussian probabilistic models and logistic regression implemented from scratch. Collaborative coursework with Evgeny Torbin.",
@@ -209,7 +209,7 @@ export const aiFeaturedProjects: Project[] = [
     status: "Completed",
     featured: true,
     commercial: false,
-    categories: ["Machine Learning", "AI", "Academic"],
+    categories: ["Machine Learning", "Academic"],
     role: "Machine Learning · Neural Networks · Academic Project",
     description:
       "Academic project exploring the building blocks of neural networks through a lightweight NumPy-based neural network library (SUI, FIT VUT). Several operations remain as assignment scaffolding / incomplete stubs — not presented as a finished production library.",
@@ -249,16 +249,16 @@ export const aiFeaturedProjects: Project[] = [
   },
   {
     id: "freecell-search",
-    name: "AI Search Algorithms — FreeCell Solver",
+    name: "Search Algorithms — FreeCell Solver",
     year: "2025–2026",
     type: "academic",
     status: "Completed",
-    featured: true,
+    featured: false,
     commercial: false,
     categories: ["AI", "Academic"],
-    role: "Classical AI · Search Algorithms · Academic Project",
+    role: "Classical Search Algorithms · Academic Project",
     description:
-      "Academic artificial intelligence project implementing and evaluating classical state-space search algorithms for FreeCell puzzles. Collaborative coursework with Evgeny Torbin (GPL-3).",
+      "Academic project implementing and evaluating classical state-space search algorithms for FreeCell puzzles. Collaborative coursework with Evgeny Torbin (GPL-3).",
     stack: [
       "C++17",
       "BFS",
@@ -283,7 +283,7 @@ export const aiFeaturedProjects: Project[] = [
     ],
     caseStudy: {
       productContext:
-        "FIT VUT SUI classical AI coursework: solve FreeCell-like state-space problems with BFS, depth-limited DFS, and A* under memory constraints.",
+        "FIT VUT SUI coursework: solve FreeCell-like state-space problems with BFS, depth-limited DFS, and A* under memory constraints.",
       myRole:
         "Collaborative academic project with Evgeny Torbin. My contribution: BFS implementation, memory limit handling, and solution-branch finalization. License: GPL-3.",
       whatIBuilt: [
@@ -337,14 +337,14 @@ export const aiFeaturedProjects: Project[] = [
   },
   {
     id: "document-analysis",
-    name: "AI-Powered Document Analysis & Information Extraction",
+    name: "Document Analysis & Information Extraction",
     year: "2025–2026",
     type: "academic",
     status: "Completed",
     featured: true,
     commercial: false,
-    categories: ["Computer Vision", "AI", "Academic"],
-    role: "Document Intelligence · Computer Vision · Multimodal AI · Collaborative Academic Project",
+    categories: ["Computer Vision", "Academic"],
+    role: "Document Intelligence · Computer Vision · Multimodal Models · Collaborative Academic Project",
     description:
       "Collaborative academic project on scanned table-of-contents extraction with geometrical positions — combining OCR, multimodal models, structured JSON extraction, and evaluation metrics (CER, F1, mIoU). I contributed to development; authorship is shared.",
     stack: [
@@ -388,16 +388,16 @@ export const aiFeaturedProjects: Project[] = [
   },
   {
     id: "smart-greenhouse",
-    name: "Smart Greenhouse — IoT & MCP Integration",
+    name: "Smart Greenhouse",
     year: "2025–2026",
     type: "academic",
     status: "Completed",
     featured: true,
     commercial: false,
-    categories: ["Mobile & IoT", "AI", "Full-Stack", "Academic"],
-    role: "IoT · Mobile Development · AI Integration · MCP · Master's Thesis",
+    categories: ["Mobile & IoT", "Full-Stack", "Academic"],
+    role: "IoT · Mobile Development · Master's Thesis",
     description:
-      "Master's thesis IoT system: Flutter mobile app, Node.js REST backend, and ESP32 firmware for monitoring and controlling a smart greenhouse — extended with a custom Model Context Protocol (MCP) server and Maestro end-to-end mobile testing.",
+      "Master's thesis IoT system: Flutter mobile app, Node.js REST backend, and ESP32 firmware for monitoring and controlling a smart greenhouse — with Maestro end-to-end mobile testing and Claude Code / Cursor used during development.",
     stack: [
       "Flutter",
       "Dart",
@@ -405,10 +405,9 @@ export const aiFeaturedProjects: Project[] = [
       "REST API",
       "Firebase",
       "IoT",
-      "Custom MCP Server",
+      "Maestro",
       "Claude Code",
       "Cursor",
-      "Maestro",
     ],
     githubUrl:
       "https://github.com/20dinara03/smart-greenhouse-mobile-THE-VUT-FIT",
@@ -417,37 +416,36 @@ export const aiFeaturedProjects: Project[] = [
     secondaryUrlLabel: "Backend API",
     aiAssistedDevelopment: true,
     image: "/projects/smart-greenhouse.jpg",
-    imageAlt: "Smart greenhouse IoT and MCP abstract cover",
+    imageAlt: "Smart greenhouse IoT system abstract cover",
     technicalHighlights: [
-      "Custom MCP server for Smart Greenhouse system integration with AI tooling",
-      "Maestro automated end-to-end mobile testing alongside AI-assisted development",
+      "End-to-end IoT stack: Flutter client, Node.js REST API, and ESP32 firmware",
+      "Maestro automated end-to-end testing for the mobile application",
     ],
     responsibilities: [
       "Developed a Flutter mobile application for monitoring and controlling greenhouse devices via backend integrations",
-      "Developed a custom Model Context Protocol (MCP) server for the Smart Greenhouse system",
-      "Applied AI-assisted software development workflows with Claude Code and Cursor",
+      "Integrated the mobile client with a Node.js REST backend and IoT device ecosystem",
+      "Used Claude Code and Cursor during implementation planning, feature work, and debugging",
       "Implemented automated end-to-end mobile application testing using Maestro",
     ],
     caseStudy: {
       productContext:
-        "Master's thesis (THE, FIT VUT): end-to-end IoT greenhouse with real-time sensing, actuator control, automation thresholds, event history, and push notifications — later extended with MCP-based AI tooling integration.",
+        "Master's thesis (THE, FIT VUT): end-to-end IoT greenhouse with real-time sensing, actuator control, automation thresholds, event history, and push notifications. The product itself is an IoT/mobile system without model-powered product features.",
       myRole:
-        "Thesis author for the mobile/IoT system; also developed a custom MCP server and Maestro E2E coverage. Specific MCP tool schemas are not enumerated here without a separate publishable server dump.",
+        "Thesis author for the mobile/IoT system, including Maestro E2E coverage and day-to-day use of Claude Code and Cursor during development.",
       whatIBuilt: [
         "Flutter app: dashboard, manual controls, automation settings, event log, FCM notifications",
         "Integration with Node.js REST backend and ESP32 firmware ecosystem",
-        "Custom MCP server for AI-assisted interaction with the greenhouse system",
         "Maestro end-to-end mobile testing workflows",
       ],
       technicalImplementation: [
         "Flutter / Dart mobile client",
         "Node.js REST API backend",
         "Firebase Cloud Messaging",
-        "Custom MCP server + Claude Code / Cursor agentic workflows",
+        "Claude Code / Cursor for development workflows",
         "Maestro for automated mobile E2E testing",
       ],
       result:
-        "Completed thesis system with IoT monitoring/control plus MCP and Maestro enhancements for AI-assisted engineering and mobile quality assurance.",
+        "Completed thesis system with IoT monitoring and control, plus Maestro-based mobile quality assurance.",
     },
   },
 ];

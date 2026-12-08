@@ -16,7 +16,7 @@ const suiProjects = [
   },
   {
     id: "freecell-search",
-    name: "AI Search Algorithms — FreeCell Solver",
+    name: "Search Algorithms — FreeCell Solver",
   },
 ];
 
@@ -114,7 +114,7 @@ export function Education() {
             <p className="mt-2 max-w-2xl text-sm text-muted">
               Also featured as{" "}
               <Link href="/projects/smart-greenhouse" className="text-accent">
-                Smart Greenhouse — IoT & MCP Integration
+                Smart Greenhouse
               </Link>
               .
             </p>
@@ -129,14 +129,14 @@ export function Education() {
                 {thesis.course}
               </p>
               <h4 className="mt-1 text-lg font-semibold text-foreground group-hover:text-accent">
-                Smart Greenhouse — IoT & MCP Integration
+                Smart Greenhouse
               </h4>
               <p className="mt-2 text-sm text-muted-foreground">
-                {thesis.description} Extended with a custom MCP server and Maestro
-                end-to-end mobile testing.
+                {thesis.description} Includes Maestro end-to-end mobile testing;
+                Claude Code and Cursor were used during development.
               </p>
               <div className="mt-3 flex flex-wrap gap-1.5">
-                {[...thesis.tags, "MCP", "Maestro"].map((tag) => (
+                {[...thesis.tags, "Maestro", "Claude Code", "Cursor"].map((tag) => (
                   <span
                     key={tag}
                     className="rounded bg-surface-elevated px-2 py-0.5 text-[11px] text-muted"

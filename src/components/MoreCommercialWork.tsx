@@ -34,7 +34,7 @@ export function MoreCommercialWork() {
         <SectionHeading
           eyebrow="More Projects"
           title="Additional portfolio projects"
-          description="Commercial frontend work, in-development builds, and planned engineering projects — filter by category."
+          description="Commercial frontend work, academic projects, and additional portfolio builds — filter by category."
         />
 
         <div

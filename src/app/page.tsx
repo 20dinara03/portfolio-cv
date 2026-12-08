@@ -19,8 +19,8 @@ const jsonLd = {
   url: profile.portfolio,
   address: {
     "@type": "PostalAddress",
-    addressLocality: profile.targetLocation,
-    addressCountry: "SK",
+    addressLocality: "Brno",
+    addressCountry: "CZ",
   },
   sameAs: [profile.github, profile.linkedin],
   worksFor: {
@@ -40,10 +40,9 @@ const jsonLd = {
     },
   ],
   knowsAbout: [
-    "AI Engineering",
     "Machine Learning",
+    "LLM Integration",
     "Agentic Coding",
-    "Generative AI",
     "Model Context Protocol",
     "Python",
     "TypeScript",
