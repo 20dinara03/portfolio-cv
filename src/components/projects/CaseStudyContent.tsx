@@ -6,6 +6,7 @@ import type { Project } from "@/types/project";
 import { resolveCaseStudy } from "@/data/projects";
 import { StatusBadge } from "@/components/ui/StatusBadge";
 import { ComparisonChart } from "@/components/projects/ComparisonChart";
+import { GitHubIcon } from "@/components/Icons";
 
 type CaseStudyContentProps = {
   project: Project;
@@ -200,6 +201,7 @@ export function CaseStudyContent({ project }: CaseStudyContentProps) {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-lg border border-border px-4 py-2.5 text-sm font-medium text-foreground transition hover:border-accent/30"
                 >
+                  <GitHubIcon size={14} />
                   View Source Code
                   <ExternalLink size={14} aria-hidden />
                 </a>
