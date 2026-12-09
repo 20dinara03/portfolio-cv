@@ -11,9 +11,9 @@ export const profile = {
   tagline:
     "Software Engineer with over two years of commercial development experience and a Master's degree in Application Development from Brno University of Technology. I work across Machine Learning, generative model integrations, agentic coding workflows, and Full-Stack Development — using Claude, Cursor, MCP integrations, and automated testing to ship reliable software.",
 
-  relocationStatus: "Brno, Czech Republic (relocating)",
-  location: "Brno, Czech Republic (relocating)",
-  targetLocation: "Brno, Czech Republic",
+  relocationStatus: "Brno, Czech Republic | Bratislava, Slovakia",
+  location: "Brno, Czech Republic | Bratislava, Slovakia",
+  targetLocation: "Brno, Czech Republic | Bratislava, Slovakia",
 
   email: "garipovad020@gmail.com",
   phone: "+420 705 924 816",

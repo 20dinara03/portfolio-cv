@@ -21,7 +21,7 @@ const jetbrains = JetBrains_Mono({
 });
 
 const siteDescription =
-  "Software Engineer focused on Machine Learning, generative model integrations, agentic coding, and Full-Stack Development — Brno, Czech Republic (relocating).";
+  "Software Engineer focused on Machine Learning, generative model integrations, agentic coding, and Full-Stack Development — Brno, Czech Republic | Bratislava, Slovakia.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(profile.portfolio),
@@ -43,6 +43,8 @@ export const metadata: Metadata = {
     "TypeScript",
     "Brno",
     "Czech Republic",
+    "Bratislava",
+    "Slovakia",
     "Portfolio",
   ],
   authors: [{ name: profile.name }],
