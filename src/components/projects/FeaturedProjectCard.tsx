@@ -48,6 +48,21 @@ export function FeaturedProjectCard({
         <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-background/20 to-transparent" />
         <div className="absolute bottom-0 left-0 right-0 p-5">
           <div className="mb-2 flex flex-wrap items-center gap-2">
+            {project.commercial && (
+              <span className="rounded-md border border-border bg-background/80 px-2 py-0.5 text-[11px] font-medium uppercase tracking-wide text-foreground">
+                Commercial Project
+              </span>
+            )}
+            {project.type === "academic" && (
+              <span className="rounded-md border border-border bg-background/80 px-2 py-0.5 text-[11px] font-medium uppercase tracking-wide text-foreground">
+                University Team Project
+              </span>
+            )}
+            {project.type === "personal" && (
+              <span className="rounded-md border border-border bg-background/80 px-2 py-0.5 text-[11px] font-medium uppercase tracking-wide text-foreground">
+                Independent Project
+              </span>
+            )}
             {project.status !== "Live" && (
               <StatusBadge status={project.status} />
             )}

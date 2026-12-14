@@ -48,11 +48,12 @@ export const academicProjects: AcademicProject[] = [
   },
   {
     id: "quake",
-    name: "Quake & Weather Dashboard",
+    name: "Quake Weather — Earthquake & Weather Dashboard",
     course: "WAP — Web Application Development",
     github: "https://github.com/20dinara03/quake-weather-WAP-VUT-FIT",
-    tags: ["TypeScript", "Web APIs"],
-    description: "TypeScript dashboard consuming external earthquake and weather APIs.",
+    tags: ["React", "TypeScript", "Vite", "Zustand"],
+    description:
+      "University team project (4 developers): interactive earthquake and weather dashboard. My contribution: Favorites/location CRUD UI, reusable components, modals, and SCSS Modules.",
   },
   {
     id: "ifj",

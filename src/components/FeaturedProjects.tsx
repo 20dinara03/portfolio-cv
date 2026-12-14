@@ -10,8 +10,8 @@ export function FeaturedProjects() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <SectionHeading
           eyebrow="Featured Projects"
-          title="Featured engineering work"
-          description="Priority projects in LLM systems, Machine Learning, classical search, document intelligence, and IoT — followed by commercial full-stack experience below."
+          title="Selected commercial and engineering work"
+          description="Featured commercial frontend projects first, then university team work and an independent AI platform — additional projects are listed below."
         />
 
         <div className="mt-10 grid gap-6 lg:grid-cols-2">

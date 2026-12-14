@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import {
+  AI_ML_FILTER_CATEGORIES,
   getMoreCommercialProjects,
   PROJECT_FILTERS,
 } from "@/data/projects";
@@ -18,6 +19,13 @@ export function MoreCommercialWork() {
 
   const filtered = useMemo(() => {
     if (filter === "All") return projects;
+    if (filter === "AI & Machine Learning") {
+      return projects.filter((project) =>
+        project.categories.some((category) =>
+          AI_ML_FILTER_CATEGORIES.includes(category),
+        ),
+      );
+    }
     return projects.filter((project) =>
       project.categories.includes(filter as ProjectCategory),
     );

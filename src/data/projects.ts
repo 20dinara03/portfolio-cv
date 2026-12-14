@@ -1,4 +1,4 @@
-import type { CaseStudy, Project } from "@/types/project";
+import type { CaseStudy, Project, ProjectCategory } from "@/types/project";
 import { aiFeaturedProjects } from "./aiProjects";
 
 /**
@@ -6,30 +6,122 @@ import { aiFeaturedProjects } from "./aiProjects";
  * No private repository URLs are published.
  */
 export const FEATURED_ORDER = [
+  "spinny",
+  "cantexniki",
+  "quake-weather",
   "ai-legal-platform",
-  "ml-binary-classifiers",
-  "neural-network-library",
-  "document-analysis",
-  "smart-greenhouse",
 ] as const;
 
 export const PROJECT_FILTERS = [
   "All",
+  "Frontend",
+  "Full-Stack",
+  "Backend",
+  "AI & Machine Learning",
+  "Academic",
+  "Mobile & IoT",
+  "E-commerce",
   "AI",
   "Machine Learning",
   "Generative AI",
-  "Full-Stack",
-  "Backend",
-  "Frontend",
-  "Mobile & IoT",
-  "E-commerce",
   "Computer Vision",
-  "Academic",
 ] as const;
+
+/** Categories matched by the composite "AI & Machine Learning" filter */
+export const AI_ML_FILTER_CATEGORIES: ProjectCategory[] = [
+  "AI",
+  "Machine Learning",
+  "Generative AI",
+  "Computer Vision",
+];
 
 
 export const projects: Project[] = [
   ...aiFeaturedProjects,
+  {
+    id: "quake-weather",
+    name: "Quake Weather — Earthquake & Weather Dashboard",
+    year: "2025",
+    type: "academic",
+    status: "Completed",
+    featured: true,
+    commercial: false,
+    categories: ["Frontend", "Full-Stack", "Academic"],
+    role: "University Team Project · FIT VUT WAP · Frontend contributor",
+    description:
+      "Interactive React and TypeScript dashboard integrating earthquake and weather data, interactive maps, and personalized location management — developed as part of a four-person university team at Brno University of Technology (WAP).",
+    stack: [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Zustand",
+      "React Router",
+      "Axios",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Radix UI",
+      "SCSS Modules",
+      "React Hook Form",
+      "Zod",
+      "Leaflet",
+      "Rust",
+      "PostgreSQL",
+      "Docker",
+    ],
+    githubUrl: "https://github.com/20dinara03/quake-weather-WAP-VUT-FIT",
+    collaborators: ["University team — 4 developers"],
+    technicalHighlights: [
+      "Favorites / location management CRUD UI with reusable components and modals",
+      "University team stack: React + TypeScript frontend with Rust/PostgreSQL backend",
+    ],
+    responsibilities: [
+      "Implemented the initial Favorites and location management interface",
+      "Developed CRUD functionality for adding, editing, and deleting favorite locations",
+      "Created reusable React components, location cards, buttons, and modal dialogs",
+      "Implemented component styling using SCSS Modules",
+      "Extended location cards with earthquake data",
+      "Contributed through GitHub feature branches and pull requests in a four-person team",
+    ],
+    caseStudy: {
+      productContext:
+        "Quake Weather is a web application developed during the Web Application Development (WAP) course at FIT VUT. It combines earthquake data from USGS, weather information, interactive geographic visualization, and user-managed locations within a single application. The frontend uses React, TypeScript, Zustand, Vite, and a shared component library; the backend is implemented using Rust and PostgreSQL by the team.",
+      myRole:
+        "Frontend contributor in a four-person university team. Confirmed personal work focused on the initial Favorites / location management CRUD UI, reusable components, modals, SCSS Modules, and showing earthquake data on location cards — not sole ownership of architecture, map, weather dashboard, auth, or Rust backend.",
+      whatIBuilt: [
+        "Initial Favorites and location management interface",
+        "CRUD for adding, editing, and deleting favorite locations",
+        "Reusable React components, location cards, buttons, and modal dialogs",
+        "SCSS Modules styling for those components",
+        "Earthquake data displayed on location cards",
+      ],
+      technicalImplementation: [
+        "Frontend (team): React 19, TypeScript, Vite, Zustand, React Router, Axios, Tailwind CSS, shadcn/ui, Radix UI, SCSS Modules, React Hook Form, Zod, Leaflet / React Leaflet, React Virtuoso",
+        "Backend (team): Rust, Axum, PostgreSQL, SQLx, REST APIs, JWT",
+        "Infrastructure (team): Docker, Docker Compose, Nginx, Git, GitHub",
+      ],
+      sections: [
+        {
+          title: "Application features (team product)",
+          bullets: [
+            "Interactive earthquake map",
+            "USGS earthquake data integration",
+            "Weather dashboard",
+            "Personalized location management",
+            "Location CRUD operations",
+            "Authentication and protected routes",
+            "Geographic filtering",
+            "Shared UI component library",
+            "Global state management",
+            "Responsive layout",
+            "External API integration",
+            "Virtualized earthquake event lists",
+          ],
+        },
+      ],
+      result:
+        "Completed university team project. Public GitHub repository available. Live demo is not linked from this portfolio.",
+    },
+  },
   {
     id: "geospatial-platform",
     name: "Geospatial Data Management & Processing Platform",
@@ -142,9 +234,9 @@ export const projects: Project[] = [
     commercial: true,
     aiAssistedDevelopment: true,
     categories: ["Frontend", "E-commerce"],
-    role: "Frontend Developer · E-commerce Platform",
+    role: "Commercial E-commerce Platform · Frontend Developer",
     description:
-      "E-commerce platform focused on product catalog interaction, filtering, shopping-cart state, REST API integration, and responsive layouts across desktop and mobile.",
+      "Commercial e-commerce platform focused on product catalog development, product filtering, shopping-cart functionality, Redux Toolkit state management, REST API integration, and responsive desktop and mobile UX.",
     stack: [
       "Next.js",
       "React",
@@ -163,8 +255,8 @@ export const projects: Project[] = [
       "Delivered responsive commerce layouts from Figma across desktop and mobile",
     ],
     technicalHighlights: [
-      "Catalog filtering and mobile filter sheet UX",
-      "Redux Toolkit cart state with API-backed checkout flow",
+      "Product catalog, filtering, and shopping-cart UX",
+      "Redux Toolkit state management with REST API-backed commerce flows",
     ],
     caseStudy: {
       productContext:
@@ -393,9 +485,9 @@ export const projects: Project[] = [
     commercial: true,
     aiAssistedDevelopment: true,
     categories: ["Frontend", "Full-Stack"],
-    role: "Frontend Developer · SaaS Web Application",
+    role: "Commercial SaaS Web Application · Frontend Developer",
     description:
-      "Production SaaS application with authenticated dashboards, CRUD interfaces, complex forms, validation, drag-and-drop editing, and REST API integration.",
+      "Commercial SaaS frontend development for interactive marketing widgets — authentication interfaces, interactive dashboards, CRUD operations, statistics and tariff management, complex forms and validation, reusable UI components, drag-and-drop editing, and REST API integration in a maintainable frontend architecture.",
     stack: [
       "Next.js",
       "React",
@@ -418,8 +510,8 @@ export const projects: Project[] = [
       "Added statistics views and tariff/plan management UX in the customer dashboard",
     ],
     technicalHighlights: [
-      "Authenticated dashboard with CRUD and REST API integration",
-      "Drag-and-drop sector editor with React Hook Form + Yup validation",
+      "Commercial SaaS dashboards with authentication, CRUD, and REST API integration",
+      "Complex forms, validation, drag-and-drop editing, statistics, and tariff management UX",
     ],
     caseStudy: {
       productContext:

@@ -1,15 +1,16 @@
 export const profile = {
   name: "Dinara Garipova",
-  professionalTitle: "Software Engineer | Machine Learning & Full-Stack",
+  professionalTitle: "Full-Stack Software Developer",
   primaryStack: [
-    "Machine Learning",
-    "Agentic Coding",
-    "Python",
+    "React",
+    "Next.js",
     "TypeScript",
-    "Full-Stack Development",
+    "Java",
+    "Python",
+    "AI Engineering",
   ] as const,
   tagline:
-    "Software Engineer with over two years of commercial development experience and a Master's degree in Application Development from Brno University of Technology. I work across Machine Learning, generative model integrations, agentic coding workflows, and Full-Stack Development — using Claude, Cursor, MCP integrations, and automated testing to ship reliable software.",
+    "Three years of commercial software development experience, including two years specializing in frontend development, plus commercial backend work and a Master's degree in Application Development from Brno University of Technology. I build modern, maintainable web applications — SaaS and e-commerce — and explore AI-powered software solutions through independent and academic projects.",
 
   relocationStatus: "Brno, Czech Republic | Bratislava, Slovakia",
   location: "Brno, Czech Republic | Bratislava, Slovakia",
@@ -29,17 +30,21 @@ export const profile = {
   },
 
   about: [
-    "I am a Software Engineer with commercial full-stack experience and an academic foundation in Machine Learning from Brno University of Technology. I enjoy building products that combine thoughtful interfaces with solid application logic — and increasingly, systems that integrate generative models and classical ML approaches.",
-    "Alongside commercial React, Next.js, and TypeScript work, I study and implement machine learning methods: generative and discriminative classifiers, neural network fundamentals, heuristic search, OCR and document intelligence, and LLM-backed applications. Day to day I use Claude Code, Cursor, MCP integrations (including Figma MCP), Claude Skills, and project-specific rules for planning and implementation — while reviewing and testing generated code rather than accepting it blindly.",
-    "I am especially interested in agentic coding, workflow automation, benchmarking and evaluation, and Responsible AI practices such as secure credential handling and controlled LLM execution. Outside of coding, I love figure skating, dancing, playing drums, fitness, and experimenting with new recipes — and exploring how software interacts with the physical world through IoT projects like my Smart Greenhouse thesis.",
+    "I am a Full-Stack Software Developer with three years of commercial software development experience, including two years specializing in frontend development, and a Master's degree in Application Development from Brno University of Technology.",
+    "My primary expertise includes React, Next.js, TypeScript, and modern web application development. I have experience building commercial SaaS platforms, e-commerce applications, reusable UI components, complex application workflows, and responsive interfaces.",
+    "My professional experience includes working with design systems, collaborating with UI/UX designers, integrating REST APIs, optimizing frontend performance, conducting code reviews, and resolving production issues.",
+    "My backend development experience with Java, Spring Boot, Python, and relational databases provides a broader understanding of software architecture and full-stack application development.",
+    "I also explore AI engineering, machine learning, automation, and AI-powered applications through independent and academic projects. Day to day I use Claude Code, Cursor, MCP integrations (including Figma MCP), Claude Skills, and project-specific rules for planning and implementation — while reviewing and testing generated code rather than accepting it blindly.",
+    "Outside of coding, I love figure skating, dancing, playing drums, fitness, and experimenting with new recipes — and exploring how software interacts with the physical world through IoT projects like my Smart Greenhouse thesis.",
   ],
 
   openTo: [
-    "Machine Learning",
-    "Software Engineering",
+    "Frontend Development",
     "Full-Stack Development",
     "Backend Development",
-    "Frontend Development",
+    "Software Engineering",
+    "AI Engineering",
+    "Machine Learning",
     "QA & Software Testing",
     "IT Analysis",
   ],
@@ -51,7 +56,7 @@ export const profile = {
         "Brno University of Technology — Faculty of Information Technology",
       period: "September 2024 – July 2026",
       focus:
-        "Java, Spring, Databases, Software Engineering, Distributed Systems, C/C++, Artificial Intelligence & Machine Learning (SUI)",
+        "Web Application Development, Software Engineering, Application Architecture, Distributed Systems, Databases, Artificial Intelligence & Machine Learning (SUI), Java, Spring, C/C++",
       note: "Program in Czech · combined with commercial frontend work at WebStead",
       highlight: true,
     },

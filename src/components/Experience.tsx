@@ -12,7 +12,7 @@ export function Experience() {
         <SectionHeading
           eyebrow="Experience"
           title="Professional experience"
-          description="Commercial software experience — Frontend Developer at WebStead and Junior Backend Developer at Meridian LLC."
+          description="Commercial software experience — Frontend Developer at WebStead and Junior Backend Developer at Meridian LLC, covering SaaS, e-commerce, and geospatial backend systems."
         />
 
         <div className="mt-10 space-y-6">

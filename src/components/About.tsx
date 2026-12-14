@@ -9,7 +9,7 @@ export function About() {
         <SectionHeading
           eyebrow="About"
           title="A little about me"
-          description="Software Engineer with Machine Learning and generative-model focus — plus commercial full-stack experience and personal interests."
+          description="Full-Stack Software Developer specializing in React, Next.js, and TypeScript — with backend, AI engineering, and Machine Learning experience."
         />
 
         <div className="mt-10 grid items-start gap-8 md:grid-cols-[220px_minmax(0,1fr)] lg:grid-cols-[260px_minmax(0,1fr)]">
